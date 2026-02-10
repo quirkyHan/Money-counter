@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-project</title>
+    <link href="/src/style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="m-4 bg-black">
+    <nav class="flex">
+        <div class="text-white text-3xl w-fit">&lt;</div>
+        <div class="text-white flex-1 text-xl font-medium self-center text-center pr-5">My profile</div>
+    </nav>
+
+    <section class="flex-col-3 justify-center bg-lightblack rounded-lg my-4 p-4">
+        <div class="relative w-48 h-48 mx-auto">
+
+        <div class="w-full h-full rounded-full border-4 border-blue-500 overflow-hidden">
+            <img src="/src/img/teio.png" alt="Profile" class="w-full h-full object-cover">
+        </div>
+        
+        <button class="absolute bottom-2 right-2 bg-black p-2 rounded-lg shadow-lg">
+            <img src="/src/img/Vector.png" alt="Camera" class="w-5 h-5">
+        </button>
+        </div>        
+        <div class="text-white font-semibold self-center flex items-center justify-center text-xl my-2">Tokai Teio</div>
+        <div class="text-lightwhite font-regular flex items-center justify-center text-sm">TokaiTeioHachimi@gmail.com</div>
+    </section>
+
+    <section>
+        <div class="flex justify-between bg-lightblack p-3 rounded-lg">
+        <div class="flex justify-between gap-3">
+          <div class="self-center"><img src="/src/img/account.png" alt="" class="w-6 h-6"></div>
+          <div>
+            <div class="text-white font-medium text-base">Account details</div>
+            <div class="text-lightwhite font-normal text-xs">Username, email, profile photo, etc</div>
+          </div>
+        </div>
+        <div class="text-white self-end font-semibold text-4xl">&gt;</div>
+      </div>
+
+    </section>
+
+    
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

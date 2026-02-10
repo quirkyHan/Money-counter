@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>my-project</title>
+    <link href="/src/style.css" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  </head>
+  <body class="m-4 bg-black">
+    <nav class="flex">
+        <div class="text-white text-3xl w-fit">&lt;</div>
+        <div class="text-white flex-1 text-xl font-medium self-center text-center pr-5">Transaction history</div>
+    </nav>
+
+    <section>
+       <div className="w-full max-w-md bg-gray-900 p-4">
+      <div className="flex items-center gap-3 bg-gray-800 rounded-lg px-4 py-3">
+        <Search className="w-5 h-5 text-gray-400" />
+        
+        <input
+          type="text"
+          placeholder="Search transaction..."
+          className="flex-1 bg-transparent text-gray-200 placeholder-gray-500 outline-none text-sm"
+        />
+        
+        <button className=" p-1 hover:bg-gray-700 rounded transition-colors">
+          <SlidersHorizontal className="w-5 h-5 text-gray-400" />
+        </button>
+      </div>
+    </div>
+    </section>
+    
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

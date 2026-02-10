@@ -1,0 +1,17 @@
+@import "tailwindcss";
+
+@theme {
+    --color-white: #F4F6FF;
+    --color-black: #0A0A0A;
+    --color-green: #2ECC71;
+    --color-red: #FF5A5F;
+    --color-blue: #2A46FF;
+    --color-yellow: #FFD700;
+    --color-lightwhite: #D6D6D6;
+    --color-lightblack: #111111;
+}
+
+@theme {
+    --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+}
+
